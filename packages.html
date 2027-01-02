@@ -1,97 +1,31 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f6f7f2">
-  <title>Packages | Nebula Edge</title>
-  <style>
-    :root {
-      font-family: "Segoe UI", Arial, sans-serif;
-      color: #17231e;
-      background: #f6f7f2;
-      font-synthesis: none;
-      text-rendering: optimizeLegibility;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      min-width: 320px;
-      min-height: 100vh;
-      margin: 0;
-      display: grid;
-      place-items: center;
-      padding: 24px;
-    }
-
-    .package-page {
-      width: min(100%, 760px);
-      padding: clamp(32px, 8vw, 76px);
-      border: 1px solid #e3e7df;
-      border-radius: 28px;
-      background: #fffefb;
-      box-shadow: 0 22px 60px rgb(34 61 48 / 9%);
-    }
-
-    .brand {
-      color: #40564a;
-      font-size: 0.95rem;
-      font-weight: 750;
-      letter-spacing: 0.02em;
-      text-decoration: none;
-    }
-
-    .eyebrow {
-      margin: 56px 0 14px;
-      color: #bd5637;
-      font-size: 0.78rem;
-      font-weight: 750;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      margin: 0;
-      font-size: clamp(2.4rem, 7vw, 4.4rem);
-      letter-spacing: -0.055em;
-      line-height: 1.05;
-    }
-
-    p {
-      max-width: 490px;
-      margin: 20px 0 34px;
-      color: #637068;
-      font-size: 1.08rem;
-      line-height: 1.7;
-    }
-
-    .back-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      color: #315c4d;
-      font-weight: 700;
-      text-decoration-thickness: 1px;
-      text-underline-offset: 4px;
-    }
-
-    .back-link:focus-visible {
-      outline: 3px solid #bd5637;
-      outline-offset: 5px;
-      border-radius: 2px;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare NEBULA EDGE travel packages and choose the right trip for you.">
+  <title>Travel Packages | NEBULA EDGE</title>
+  <link rel="stylesheet" href="common.css">
+  <script src="commonscript.js" defer></script>
 </head>
 <body>
-  <main class="package-page">
-    <a class="brand" href="index.html">Nebula Edge</a>
-    <p class="eyebrow">Packages</p>
-    <h1>We’ll plan the rest.</h1>
-    <p>Our getaways are taking shape. Check back soon for thoughtfully planned trips made for lighter packing and bigger moments.</p>
-    <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Back to the start</a>
+  <header class="site-header">
+    <a class="brand" href="homepage.html" aria-label="NEBULA EDGE home"><span class="brand-mark" aria-hidden="true">✈</span> NEBULA EDGE</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="homepage.html">Home</a><a href="destinations.html">Destinations</a><a class="active" aria-current="page" href="packages.html">Packages</a><a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-hero packages-hero"><h1>Our Travel Packages</h1><p>Choose the perfect package for your journey.</p></section>
+    <section class="section package-list" aria-label="Available travel packages">
+      <div class="package-grid">
+        <article class="package-card"><h2>Basic Package</h2><p>5 Days / 4 Nights</p><strong class="price">₹10,000</strong><a class="button button-small" href="contact.html">Book Now</a></article>
+        <article class="package-card"><h2>Premium Package</h2><p>7 Days / 6 Nights</p><strong class="price">₹20,000</strong><a class="button button-small" href="contact.html">Book Now</a></article>
+        <article class="package-card"><h2>Luxury Package</h2><p>10 Days / 9 Nights</p><strong class="price">₹35,000</strong><a class="button button-small" href="contact.html">Book Now</a></article>
+      </div>
+    </section>
   </main>
+  <footer class="site-footer">© <span data-year>2026</span> NEBULA EDGE. All Rights Reserved.</footer>
 </body>
 </html>
